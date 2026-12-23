@@ -29,4 +29,4 @@ with file_path.open('r') as file:
 
 # Generate the pip install command
 package_names = ' '.join(data['Package'].tolist())
-print(f'pip3 install --upgrade {package_names}')
+print(f'pip install --upgrade {package_names}')
